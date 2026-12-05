@@ -112752,3 +112752,355 @@
     - Omochice
     - thinca
   log: https://matrix.to/#/#vim-jp_reading-vimrc:gitter.im/$kJXxErM6U_zUNE_JBVXE3WkJKungxbImRXBVoZ0hsg8
+- id: 752
+  date: 2026-12-05 23:00
+  author:
+    name: lambdalisue
+    url: https://github.com/lambdalisue
+  vimrcs:
+    - name: after/ftplugin/css.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/css.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/css.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: after/ftplugin/go.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/go.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/go.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: after/ftplugin/help.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/help.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/help.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: after/ftplugin/html.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/html.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/html.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: after/ftplugin/javascript.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/javascript.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/javascript.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: after/ftplugin/json.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/json.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/json.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: after/ftplugin/lua.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/lua.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/lua.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: after/ftplugin/markdown.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/markdown.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/markdown.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: after/ftplugin/proto.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/proto.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/proto.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: after/ftplugin/python.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/python.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/python.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: after/ftplugin/qf.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/qf.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/qf.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: after/ftplugin/rust.lua
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/rust.lua
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/rust.lua
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: after/ftplugin/rust.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/rust.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/rust.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: after/ftplugin/sh.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/sh.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/sh.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: after/ftplugin/sql.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/sql.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/sql.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: after/ftplugin/terminal.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/terminal.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/terminal.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: after/ftplugin/terraform.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/terraform.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/terraform.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: after/ftplugin/tsv.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/tsv.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/tsv.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: after/ftplugin/typescript.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/typescript.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/typescript.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: after/ftplugin/vim.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/vim.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/vim.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: after/ftplugin/vimspec.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/vimspec.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/vimspec.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: after/ftplugin/yaml.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/yaml.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/yaml.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: after/ftplugin/zsh.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/zsh.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/zsh.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: conf.d/kanaemi-mode.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/conf.d/kanaemi-mode.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/conf.d/kanaemi-mode.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: conf.d/statusline.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/conf.d/statusline.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/conf.d/statusline.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: fall/custom.ts
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/fall/custom.ts
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/fall/custom.ts
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: ftdetect/docker.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/ftdetect/docker.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/ftdetect/docker.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: ftdetect/env.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/ftdetect/env.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/ftdetect/env.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: ftdetect/envrc.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/ftdetect/envrc.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/ftdetect/envrc.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: ftdetect/gitconfig.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/ftdetect/gitconfig.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/ftdetect/gitconfig.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: ftdetect/jsonc.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/ftdetect/jsonc.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/ftdetect/jsonc.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: ftdetect/terminal.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/ftdetect/terminal.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/ftdetect/terminal.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: lese/custom.lua
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lese/custom.lua
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lese/custom.lua
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: lsp/bashls.lua
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/bashls.lua
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/bashls.lua
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: lsp/denols.lua
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/denols.lua
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/denols.lua
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: lsp/eslint.lua
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/eslint.lua
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/eslint.lua
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: lsp/gopls.lua
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/gopls.lua
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/gopls.lua
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: lsp/jsonls.lua
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/jsonls.lua
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/jsonls.lua
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: lsp/lua_ls.lua
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/lua_ls.lua
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/lua_ls.lua
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: lsp/protols.lua
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/protols.lua
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/protols.lua
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: lsp/pyright.lua
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/pyright.lua
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/pyright.lua
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: lsp/ruff.lua
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/ruff.lua
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/ruff.lua
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: lsp/rust_analyzer.lua
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/rust_analyzer.lua
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/rust_analyzer.lua
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: lsp/tailwindcss.lua
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/tailwindcss.lua
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/tailwindcss.lua
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: lsp/terraformls.lua
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/terraformls.lua
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/terraformls.lua
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: lsp/ts_ls.lua
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/ts_ls.lua
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/ts_ls.lua
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: lsp/vimls.lua
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/vimls.lua
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/vimls.lua
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: lsp/yamlls.lua
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/yamlls.lua
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/yamlls.lua
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: plugin/base64.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin/base64.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin/base64.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: plugin/floating.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin/floating.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin/floating.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: plugin/smartfold.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin/smartfold.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin/smartfold.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: plugin/tabjoin.lua
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin/tabjoin.lua
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin/tabjoin.lua
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: plugin/uuid.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin/uuid.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin/uuid.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: plugin/yank.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin/yank.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin/yank.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: plugin.d/aibo.lua
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/aibo.lua
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/aibo.lua
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: plugin.d/battery.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/battery.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/battery.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: plugin.d/fern-git-status.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/fern-git-status.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/fern-git-status.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: plugin.d/fern.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/fern.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/fern.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: plugin.d/glyph-palette.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/glyph-palette.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/glyph-palette.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: plugin.d/jin.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/jin.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/jin.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: plugin.d/lese.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/lese.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/lese.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: plugin.d/lsp.lua
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/lsp.lua
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/lsp.lua
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: plugin.d/mr.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/mr.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/mr.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: plugin.d/nvim-notify.lua
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/nvim-notify.lua
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/nvim-notify.lua
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: plugin.d/nvim-treesitter.lua
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/nvim-treesitter.lua
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/nvim-treesitter.lua
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: plugin.d/openbrowser.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/openbrowser.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/openbrowser.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: plugin.d/suda.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/suda.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/suda.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: plugin.d/wifi.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/wifi.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/wifi.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: template/autoload/vital/template.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/template/autoload/vital/template.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/template/autoload/vital/template.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: template/doc/template.txt
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/template/doc/template.txt
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/template/doc/template.txt
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: template/ftplugin/template.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/template/ftplugin/template.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/template/ftplugin/template.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: template/plugin/template.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/template/plugin/template.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/template/plugin/template.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: template/syntax/template.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/template/syntax/template.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/template/syntax/template.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: template/LICENSE.md
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/template/LICENSE.md
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/template/LICENSE.md
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: template/template.c
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/template/template.c
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/template/template.c
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: template/template.sh
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/template/template.sh
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/template/template.sh
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: template/template.vue
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/template/template.vue
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/template/template.vue
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: template/template.vue.test.js
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/template/template.vue.test.js
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/template/template.vue.test.js
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: template/template.vue.ts
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/template/template.vue.ts
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/template/template.vue.ts
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: .gitignore
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/.gitignore
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/.gitignore
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: ginit.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/ginit.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/ginit.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: init.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/init.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/init.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: jetpack.vim
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/jetpack.vim
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/jetpack.vim
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: vimrc
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/vimrc
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/vimrc
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+    - name: vimrc.min
+      url: https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/vimrc.min
+      raw_url: https://raw.githubusercontent.com/lambdalisue/dotfiles/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/vimrc.min
+      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
+  part: 後編
+  other: null
+  members:
+    - Omochice
+    - thinca
+  log: https://matrix.to/#/#vim-jp_reading-vimrc:gitter.im/$mJ9myn3SN6vFs2ivPDkBupyscmuh_lDxuPa2SHq4m8I
