@@ -1,348 +1,354 @@
-- id: 752
-  date: 2026-12-05 23:00
+- id: 753
+  date: 2026-12-12 23:00
   author:
-    name: lambdalisue
-    url: https://github.com/lambdalisue
+    name: atusy
+    url: https://github.com/atusy
   vimrcs:
     - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/css.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: after/ftplugin/css.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/go.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: after/ftplugin/go.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/help.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: after/ftplugin/help.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/html.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: after/ftplugin/html.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/javascript.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: after/ftplugin/javascript.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/json.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: after/ftplugin/json.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/lua.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: after/ftplugin/lua.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/markdown.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: after/ftplugin/markdown.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/proto.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: after/ftplugin/proto.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/python.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: after/ftplugin/python.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/qf.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: after/ftplugin/qf.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/rust.lua
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: after/ftplugin/rust.lua
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/rust.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: after/ftplugin/rust.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/sh.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: after/ftplugin/sh.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/sql.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: after/ftplugin/sql.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/terminal.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: after/ftplugin/terminal.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/terraform.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: after/ftplugin/terraform.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/tsv.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: after/ftplugin/tsv.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/typescript.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: after/ftplugin/typescript.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/vim.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: after/ftplugin/vim.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/vimspec.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: after/ftplugin/vimspec.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/yaml.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: after/ftplugin/yaml.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/after/ftplugin/zsh.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: after/ftplugin/zsh.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/conf.d/kanaemi-mode.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: conf.d/kanaemi-mode.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/conf.d/statusline.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: conf.d/statusline.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/fall/custom.ts
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: fall/custom.ts
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/ftdetect/docker.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: ftdetect/docker.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/ftdetect/env.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: ftdetect/env.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/ftdetect/envrc.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: ftdetect/envrc.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/ftdetect/gitconfig.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: ftdetect/gitconfig.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/ftdetect/jsonc.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: ftdetect/jsonc.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/ftdetect/terminal.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: ftdetect/terminal.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lese/custom.lua
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: lese/custom.lua
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/bashls.lua
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: lsp/bashls.lua
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/denols.lua
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: lsp/denols.lua
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/eslint.lua
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: lsp/eslint.lua
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/gopls.lua
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: lsp/gopls.lua
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/jsonls.lua
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: lsp/jsonls.lua
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/lua_ls.lua
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: lsp/lua_ls.lua
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/protols.lua
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: lsp/protols.lua
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/pyright.lua
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: lsp/pyright.lua
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/ruff.lua
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: lsp/ruff.lua
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/rust_analyzer.lua
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: lsp/rust_analyzer.lua
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/tailwindcss.lua
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: lsp/tailwindcss.lua
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/terraformls.lua
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: lsp/terraformls.lua
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/ts_ls.lua
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: lsp/ts_ls.lua
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/vimls.lua
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: lsp/vimls.lua
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/lsp/yamlls.lua
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: lsp/yamlls.lua
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin/base64.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: plugin/base64.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin/floating.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: plugin/floating.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin/smartfold.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: plugin/smartfold.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin/tabjoin.lua
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: plugin/tabjoin.lua
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin/uuid.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: plugin/uuid.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin/yank.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: plugin/yank.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/aibo.lua
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: plugin.d/aibo.lua
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/battery.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: plugin.d/battery.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/fern-git-status.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: plugin.d/fern-git-status.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/fern.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: plugin.d/fern.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/glyph-palette.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: plugin.d/glyph-palette.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/jin.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: plugin.d/jin.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/lese.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: plugin.d/lese.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/lsp.lua
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: plugin.d/lsp.lua
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/mr.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: plugin.d/mr.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/nvim-notify.lua
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: plugin.d/nvim-notify.lua
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/nvim-treesitter.lua
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: plugin.d/nvim-treesitter.lua
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/openbrowser.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: plugin.d/openbrowser.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/suda.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: plugin.d/suda.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/plugin.d/wifi.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: plugin.d/wifi.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/template/autoload/vital/template.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: template/autoload/vital/template.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/template/doc/template.txt
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: template/doc/template.txt
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/template/ftplugin/template.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: template/ftplugin/template.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/template/plugin/template.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: template/plugin/template.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/template/syntax/template.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: template/syntax/template.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/template/LICENSE.md
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: template/LICENSE.md
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/template/template.c
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: template/template.c
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/template/template.sh
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: template/template.sh
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/template/template.vue
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: template/template.vue
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/template/template.vue.test.js
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: template/template.vue.test.js
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/template/template.vue.ts
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: template/template.vue.ts
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/.gitignore
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: .gitignore
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/ginit.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: ginit.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/init.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: init.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/jetpack.vim
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: jetpack.vim
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/vimrc
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: vimrc
-    - url: >-
-        https://github.com/lambdalisue/dotfiles/blob/1b49063a7bf49a9577eccdfd8686489616a9c94d/home/config/nvim/vimrc.min
-      hash: 1b49063a7bf49a9577eccdfd8686489616a9c94d
-      name: vimrc.min
-  part: 後編
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/after/ftplugin/help.lua
+      hash: null
+      name: dot_config/nvim/after/ftplugin/help.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/after/ftplugin/rmd.lua
+      hash: null
+      name: dot_config/nvim/after/ftplugin/rmd.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/after/lsp/basedpyright.lua
+      hash: null
+      name: dot_config/nvim/after/lsp/basedpyright.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/after/lsp/bashls.lua
+      hash: null
+      name: dot_config/nvim/after/lsp/bashls.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/after/lsp/copilot.lua
+      hash: null
+      name: dot_config/nvim/after/lsp/copilot.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/after/lsp/denols.lua
+      hash: null
+      name: dot_config/nvim/after/lsp/denols.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/after/lsp/gopls.lua
+      hash: null
+      name: dot_config/nvim/after/lsp/gopls.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/after/lsp/jsonls.lua
+      hash: null
+      name: dot_config/nvim/after/lsp/jsonls.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/after/lsp/kakehashi.lua
+      hash: null
+      name: dot_config/nvim/after/lsp/kakehashi.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/after/lsp/lua_ls.lua
+      hash: null
+      name: dot_config/nvim/after/lsp/lua_ls.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/after/lsp/pyright.lua
+      hash: null
+      name: dot_config/nvim/after/lsp/pyright.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/after/lsp/r_language_server.lua
+      hash: null
+      name: dot_config/nvim/after/lsp/r_language_server.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/after/lsp/rust_analyzer.lua
+      hash: null
+      name: dot_config/nvim/after/lsp/rust_analyzer.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/after/lsp/rust.lua
+      hash: null
+      name: dot_config/nvim/after/lsp/rust.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/after/lsp/terraformls.lua
+      hash: null
+      name: dot_config/nvim/after/lsp/terraformls.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/after/lsp/ts_ls.lua
+      hash: null
+      name: dot_config/nvim/after/lsp/ts_ls.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/after/lsp/tsgo.lua
+      hash: null
+      name: dot_config/nvim/after/lsp/tsgo.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/after/lsp/yamlls.lua
+      hash: null
+      name: dot_config/nvim/after/lsp/yamlls.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/ai/prompt/copilot_chat.lua
+      hash: null
+      name: dot_config/nvim/lua/atusy/ai/prompt/copilot_chat.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/ai/prompt/gal.lua
+      hash: null
+      name: dot_config/nvim/lua/atusy/ai/prompt/gal.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/bin/deno.lua
+      hash: null
+      name: dot_config/nvim/lua/atusy/bin/deno.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/cmd/wincmd.lua
+      hash: null
+      name: dot_config/nvim/lua/atusy/cmd/wincmd.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/keymap/palette_items.lua
+      hash: null
+      name: dot_config/nvim/lua/atusy/keymap/palette_items.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/keymap/palette.lua
+      hash: null
+      name: dot_config/nvim/lua/atusy/keymap/palette.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/lsp/cmdline_completion.lua
+      hash: null
+      name: dot_config/nvim/lua/atusy/lsp/cmdline_completion.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/lsp/deno.lua
+      hash: null
+      name: dot_config/nvim/lua/atusy/lsp/deno.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/misc/cfile.lua
+      hash: null
+      name: dot_config/nvim/lua/atusy/misc/cfile.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/parser/emmet.lua
+      hash: null
+      name: dot_config/nvim/lua/atusy/parser/emmet.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/diagnostic.lua
+      hash: null
+      name: dot_config/nvim/lua/atusy/diagnostic.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/filetype.lua
+      hash: null
+      name: dot_config/nvim/lua/atusy/filetype.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/fold.lua
+      hash: null
+      name: dot_config/nvim/lua/atusy/fold.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/highlight.lua
+      hash: null
+      name: dot_config/nvim/lua/atusy/highlight.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/init.lua
+      hash: null
+      name: dot_config/nvim/lua/atusy/init.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/lazy.lua
+      hash: null
+      name: dot_config/nvim/lua/atusy/lazy.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/lsp.lua
+      hash: null
+      name: dot_config/nvim/lua/atusy/lsp.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/misc.lua
+      hash: null
+      name: dot_config/nvim/lua/atusy/misc.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/mouse.lua
+      hash: null
+      name: dot_config/nvim/lua/atusy/mouse.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/opt.lua
+      hash: null
+      name: dot_config/nvim/lua/atusy/opt.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/treesitter.lua
+      hash: null
+      name: dot_config/nvim/lua/atusy/treesitter.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/denops/init.lua
+      hash: null
+      name: dot_config/nvim/lua/plugins/denops/init.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/denops/utils.lua
+      hash: null
+      name: dot_config/nvim/lua/plugins/denops/utils.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/fyler/init.lua
+      hash: null
+      name: dot_config/nvim/lua/plugins/fyler/init.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/fyler/mappings.lua
+      hash: null
+      name: dot_config/nvim/lua/plugins/fyler/mappings.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/git/commit.lua
+      hash: null
+      name: dot_config/nvim/lua/plugins/git/commit.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/git/init.lua
+      hash: null
+      name: dot_config/nvim/lua/plugins/git/init.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/git/log.lua
+      hash: null
+      name: dot_config/nvim/lua/plugins/git/log.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/hover/providers/cmdhelp.lua
+      hash: null
+      name: dot_config/nvim/lua/plugins/hover/providers/cmdhelp.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/hover/init.lua
+      hash: null
+      name: dot_config/nvim/lua/plugins/hover/init.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/insx/endwise.lua
+      hash: null
+      name: dot_config/nvim/lua/plugins/insx/endwise.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/insx/init.lua
+      hash: null
+      name: dot_config/nvim/lua/plugins/insx/init.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/laser/completion.lua
+      hash: null
+      name: dot_config/nvim/lua/plugins/laser/completion.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/laser/init.lua
+      hash: null
+      name: dot_config/nvim/lua/plugins/laser/init.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/lsp/init.lua
+      hash: null
+      name: dot_config/nvim/lua/plugins/lsp/init.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/mini/_data.lua
+      hash: null
+      name: dot_config/nvim/lua/plugins/mini/_data.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/mini/ai.lua
+      hash: null
+      name: dot_config/nvim/lua/plugins/mini/ai.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/mini/icons.lua
+      hash: null
+      name: dot_config/nvim/lua/plugins/mini/icons.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/mini/indentscope.lua
+      hash: null
+      name: dot_config/nvim/lua/plugins/mini/indentscope.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/mini/init.lua
+      hash: null
+      name: dot_config/nvim/lua/plugins/mini/init.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/mini/statusline.lua
+      hash: null
+      name: dot_config/nvim/lua/plugins/mini/statusline.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/mini/surround.lua
+      hash: null
+      name: dot_config/nvim/lua/plugins/mini/surround.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/oil/init.lua
+      hash: null
+      name: dot_config/nvim/lua/plugins/oil/init.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/skkelua/azik.lua
+      hash: null
+      name: dot_config/nvim/lua/plugins/skkelua/azik.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/skkelua/init.lua
+      hash: null
+      name: dot_config/nvim/lua/plugins/skkelua/init.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/skkelua/laser.lua
+      hash: null
+      name: dot_config/nvim/lua/plugins/skkelua/laser.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/telescope/picker/init.lua
+      hash: null
+      name: dot_config/nvim/lua/plugins/telescope/picker/init.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/telescope/sorter/init.lua
+      hash: null
+      name: dot_config/nvim/lua/plugins/telescope/sorter/init.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/telescope/init.lua
+      hash: null
+      name: dot_config/nvim/lua/plugins/telescope/init.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/chowcho.lua
+      hash: null
+      name: dot_config/nvim/lua/plugins/chowcho.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/colorscheme.lua
+      hash: null
+      name: dot_config/nvim/lua/plugins/colorscheme.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/nvim-treesitter.lua
+      hash: null
+      name: dot_config/nvim/lua/plugins/nvim-treesitter.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins.lua
+      hash: null
+      name: dot_config/nvim/lua/plugins.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/queries/bash/highlights.scm
+      hash: null
+      name: dot_config/nvim/queries/bash/highlights.scm
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/queries/lua/injections.scm
+      hash: null
+      name: dot_config/nvim/queries/lua/injections.scm
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/queries/markdown/folds.scm
+      hash: null
+      name: dot_config/nvim/queries/markdown/folds.scm
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/queries/markdown/highlights.scm
+      hash: null
+      name: dot_config/nvim/queries/markdown/highlights.scm
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/queries/toml/highlights.scm
+      hash: null
+      name: dot_config/nvim/queries/toml/highlights.scm
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/queries/toml/injections.scm
+      hash: null
+      name: dot_config/nvim/queries/toml/injections.scm
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/queries/unifieddiff/highlights.scm
+      hash: null
+      name: dot_config/nvim/queries/unifieddiff/highlights.scm
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/queries/uri/highlights.scm
+      hash: null
+      name: dot_config/nvim/queries/uri/highlights.scm
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/tests/minimal_init.lua
+      hash: null
+      name: dot_config/nvim/tests/minimal_init.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/tests/test_cmdline_completion_providers.lua
+      hash: null
+      name: dot_config/nvim/tests/test_cmdline_completion_providers.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/tests/test_cmdline_completion_rpc.lua
+      hash: null
+      name: dot_config/nvim/tests/test_cmdline_completion_rpc.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/tests/test_laser.lua
+      hash: null
+      name: dot_config/nvim/tests/test_laser.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/tests/test_skkelua_laser.lua
+      hash: null
+      name: dot_config/nvim/tests/test_skkelua_laser.lua
+    - url: https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/init.lua
+      hash: null
+      name: dot_config/nvim/init.lua
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lazy-lock.json
+      hash: null
+      name: dot_config/nvim/lazy-lock.json
+    - url: https://github.com/atusy/dotfiles/blob/main/.nvim.lua
+      hash: null
+      name: .nvim.lua
+  part: null
   other: null
