@@ -1,354 +1,356 @@
-- id: 753
-  date: 2026-12-12 23:00
+- id: 754
+  date: 2026-12-19 23:00
   author:
     name: atusy
     url: https://github.com/atusy
   vimrcs:
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/after/ftplugin/help.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/after/ftplugin/help.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/after/ftplugin/help.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/after/ftplugin/rmd.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/after/ftplugin/rmd.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/after/ftplugin/rmd.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/after/lsp/basedpyright.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/after/lsp/basedpyright.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/after/lsp/basedpyright.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/after/lsp/bashls.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/after/lsp/bashls.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/after/lsp/bashls.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/after/lsp/copilot.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/after/lsp/copilot.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/after/lsp/copilot.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/after/lsp/denols.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/after/lsp/denols.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/after/lsp/denols.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/after/lsp/gopls.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/after/lsp/gopls.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/after/lsp/gopls.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/after/lsp/jsonls.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/after/lsp/jsonls.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/after/lsp/jsonls.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/after/lsp/kakehashi.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/after/lsp/kakehashi.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/after/lsp/kakehashi.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/after/lsp/lua_ls.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/after/lsp/lua_ls.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/after/lsp/lua_ls.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/after/lsp/pyright.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/after/lsp/pyright.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/after/lsp/pyright.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/after/lsp/r_language_server.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/after/lsp/r_language_server.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/after/lsp/r_language_server.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/after/lsp/rust_analyzer.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/after/lsp/rust_analyzer.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/after/lsp/rust_analyzer.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/after/lsp/rust.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/after/lsp/rust.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/after/lsp/rust.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/after/lsp/terraformls.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/after/lsp/terraformls.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/after/lsp/terraformls.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/after/lsp/ts_ls.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/after/lsp/ts_ls.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/after/lsp/ts_ls.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/after/lsp/tsgo.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/after/lsp/tsgo.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/after/lsp/tsgo.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/after/lsp/yamlls.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/after/lsp/yamlls.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/after/lsp/yamlls.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/ai/prompt/copilot_chat.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/ai/prompt/copilot_chat.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/atusy/ai/prompt/copilot_chat.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/ai/prompt/gal.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/ai/prompt/gal.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/atusy/ai/prompt/gal.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/bin/deno.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/bin/deno.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/atusy/bin/deno.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/cmd/wincmd.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/cmd/wincmd.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/atusy/cmd/wincmd.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/keymap/palette_items.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/keymap/palette_items.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/atusy/keymap/palette_items.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/keymap/palette.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/keymap/palette.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/atusy/keymap/palette.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/lsp/cmdline_completion.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/lsp/cmdline_completion.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/atusy/lsp/cmdline_completion.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/lsp/deno.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/lsp/deno.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/atusy/lsp/deno.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/misc/cfile.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/misc/cfile.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/atusy/misc/cfile.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/parser/emmet.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/parser/emmet.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/atusy/parser/emmet.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/diagnostic.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/diagnostic.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/atusy/diagnostic.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/filetype.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/filetype.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/atusy/filetype.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/fold.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/fold.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/atusy/fold.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/highlight.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/highlight.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/atusy/highlight.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/init.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/init.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/atusy/init.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/lazy.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/lazy.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/atusy/lazy.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/lsp.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/lsp.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/atusy/lsp.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/misc.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/misc.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/atusy/misc.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/mouse.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/mouse.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/atusy/mouse.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/opt.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/opt.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/atusy/opt.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/atusy/treesitter.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/treesitter.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/atusy/treesitter.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/denops/init.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/denops/init.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/plugins/denops/init.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/denops/utils.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/denops/utils.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/plugins/denops/utils.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/fyler/init.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/fyler/init.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/plugins/fyler/init.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/fyler/mappings.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/fyler/mappings.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/plugins/fyler/mappings.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/git/commit.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/git/commit.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/plugins/git/commit.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/git/init.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/git/init.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/plugins/git/init.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/git/log.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/git/log.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/plugins/git/log.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/hover/providers/cmdhelp.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/hover/providers/cmdhelp.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/plugins/hover/providers/cmdhelp.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/hover/init.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/hover/init.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/plugins/hover/init.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/insx/endwise.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/insx/endwise.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/plugins/insx/endwise.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/insx/init.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/insx/init.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/plugins/insx/init.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/laser/completion.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/laser/completion.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/plugins/laser/completion.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/laser/init.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/laser/init.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/plugins/laser/init.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/lsp/init.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/lsp/init.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/plugins/lsp/init.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/mini/_data.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/mini/_data.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/plugins/mini/_data.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/mini/ai.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/mini/ai.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/plugins/mini/ai.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/mini/icons.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/mini/icons.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/plugins/mini/icons.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/mini/indentscope.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/mini/indentscope.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/plugins/mini/indentscope.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/mini/init.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/mini/init.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/plugins/mini/init.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/mini/statusline.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/mini/statusline.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/plugins/mini/statusline.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/mini/surround.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/mini/surround.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/plugins/mini/surround.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/oil/init.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/oil/init.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/plugins/oil/init.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/skkelua/azik.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/skkelua/azik.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/plugins/skkelua/azik.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/skkelua/init.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/skkelua/init.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/plugins/skkelua/init.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/skkelua/laser.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/skkelua/laser.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/plugins/skkelua/laser.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/telescope/picker/init.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/telescope/picker/init.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/plugins/telescope/picker/init.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/telescope/sorter/init.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/telescope/sorter/init.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/plugins/telescope/sorter/init.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/telescope/init.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/telescope/init.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/plugins/telescope/init.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/chowcho.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/chowcho.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/plugins/chowcho.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/colorscheme.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/colorscheme.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/plugins/colorscheme.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins/nvim-treesitter.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/nvim-treesitter.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/plugins/nvim-treesitter.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lua/plugins.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lua/plugins.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/queries/bash/highlights.scm
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/queries/bash/highlights.scm
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/queries/bash/highlights.scm
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/queries/lua/injections.scm
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/queries/lua/injections.scm
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/queries/lua/injections.scm
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/queries/markdown/folds.scm
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/queries/markdown/folds.scm
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/queries/markdown/folds.scm
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/queries/markdown/highlights.scm
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/queries/markdown/highlights.scm
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/queries/markdown/highlights.scm
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/queries/toml/highlights.scm
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/queries/toml/highlights.scm
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/queries/toml/highlights.scm
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/queries/toml/injections.scm
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/queries/toml/injections.scm
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/queries/toml/injections.scm
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/queries/unifieddiff/highlights.scm
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/queries/unifieddiff/highlights.scm
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/queries/unifieddiff/highlights.scm
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/queries/uri/highlights.scm
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/queries/uri/highlights.scm
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/queries/uri/highlights.scm
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/tests/minimal_init.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/tests/minimal_init.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/tests/minimal_init.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/tests/test_cmdline_completion_providers.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/tests/test_cmdline_completion_providers.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/tests/test_cmdline_completion_providers.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/tests/test_cmdline_completion_rpc.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/tests/test_cmdline_completion_rpc.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/tests/test_cmdline_completion_rpc.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/tests/test_laser.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/tests/test_laser.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/tests/test_laser.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/tests/test_skkelua_laser.lua
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/tests/test_skkelua_laser.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/tests/test_skkelua_laser.lua
-    - url: https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/init.lua
-      hash: null
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/init.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/init.lua
     - url: >-
-        https://github.com/atusy/dotfiles/blob/main/dot_config/nvim/lazy-lock.json
-      hash: null
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lazy-lock.json
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: dot_config/nvim/lazy-lock.json
-    - url: https://github.com/atusy/dotfiles/blob/main/.nvim.lua
-      hash: null
+    - url: >-
+        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/.nvim.lua
+      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
       name: .nvim.lua
-  part: null
+  part: 後編
   other: null
