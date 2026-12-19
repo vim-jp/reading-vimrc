@@ -1,356 +1,1769 @@
-- id: 754
-  date: 2026-12-19 23:00
+- id: 755
+  date: 2026-12-26 23:00
   author:
-    name: atusy
-    url: https://github.com/atusy
+    name: yukimemi
+    url: https://github.com/yukimemi
   vimrcs:
     - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/after/ftplugin/help.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/after/ftplugin/help.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/after/ftplugin/rmd.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/after/ftplugin/rmd.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/after/lsp/basedpyright.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/after/lsp/basedpyright.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/after/lsp/bashls.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/after/lsp/bashls.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/after/lsp/copilot.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/after/lsp/copilot.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/after/lsp/denols.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/after/lsp/denols.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/after/lsp/gopls.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/after/lsp/gopls.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/after/lsp/jsonls.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/after/lsp/jsonls.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/after/lsp/kakehashi.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/after/lsp/kakehashi.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/after/lsp/lua_ls.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/after/lsp/lua_ls.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/after/lsp/pyright.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/after/lsp/pyright.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/after/lsp/r_language_server.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/after/lsp/r_language_server.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/after/lsp/rust_analyzer.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/after/lsp/rust_analyzer.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/after/lsp/rust.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/after/lsp/rust.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/after/lsp/terraformls.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/after/lsp/terraformls.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/after/lsp/ts_ls.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/after/lsp/ts_ls.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/after/lsp/tsgo.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/after/lsp/tsgo.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/after/lsp/yamlls.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/after/lsp/yamlls.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/ai/prompt/copilot_chat.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/atusy/ai/prompt/copilot_chat.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/ai/prompt/gal.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/atusy/ai/prompt/gal.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/bin/deno.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/atusy/bin/deno.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/cmd/wincmd.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/atusy/cmd/wincmd.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/keymap/palette_items.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/atusy/keymap/palette_items.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/keymap/palette.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/atusy/keymap/palette.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/lsp/cmdline_completion.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/atusy/lsp/cmdline_completion.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/lsp/deno.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/atusy/lsp/deno.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/misc/cfile.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/atusy/misc/cfile.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/parser/emmet.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/atusy/parser/emmet.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/diagnostic.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/atusy/diagnostic.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/filetype.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/atusy/filetype.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/fold.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/atusy/fold.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/highlight.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/atusy/highlight.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/init.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/atusy/init.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/lazy.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/atusy/lazy.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/lsp.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/atusy/lsp.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/misc.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/atusy/misc.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/mouse.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/atusy/mouse.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/opt.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/atusy/opt.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/atusy/treesitter.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/atusy/treesitter.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/denops/init.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/plugins/denops/init.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/denops/utils.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/plugins/denops/utils.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/fyler/init.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/plugins/fyler/init.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/fyler/mappings.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/plugins/fyler/mappings.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/git/commit.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/plugins/git/commit.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/git/init.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/plugins/git/init.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/git/log.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/plugins/git/log.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/hover/providers/cmdhelp.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/plugins/hover/providers/cmdhelp.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/hover/init.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/plugins/hover/init.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/insx/endwise.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/plugins/insx/endwise.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/insx/init.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/plugins/insx/init.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/laser/completion.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/plugins/laser/completion.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/laser/init.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/plugins/laser/init.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/lsp/init.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/plugins/lsp/init.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/mini/_data.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/plugins/mini/_data.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/mini/ai.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/plugins/mini/ai.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/mini/icons.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/plugins/mini/icons.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/mini/indentscope.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/plugins/mini/indentscope.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/mini/init.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/plugins/mini/init.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/mini/statusline.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/plugins/mini/statusline.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/mini/surround.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/plugins/mini/surround.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/oil/init.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/plugins/oil/init.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/skkelua/azik.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/plugins/skkelua/azik.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/skkelua/init.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/plugins/skkelua/init.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/skkelua/laser.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/plugins/skkelua/laser.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/telescope/picker/init.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/plugins/telescope/picker/init.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/telescope/sorter/init.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/plugins/telescope/sorter/init.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/telescope/init.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/plugins/telescope/init.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/chowcho.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/plugins/chowcho.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/colorscheme.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/plugins/colorscheme.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins/nvim-treesitter.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/plugins/nvim-treesitter.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lua/plugins.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lua/plugins.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/queries/bash/highlights.scm
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/queries/bash/highlights.scm
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/queries/lua/injections.scm
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/queries/lua/injections.scm
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/queries/markdown/folds.scm
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/queries/markdown/folds.scm
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/queries/markdown/highlights.scm
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/queries/markdown/highlights.scm
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/queries/toml/highlights.scm
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/queries/toml/highlights.scm
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/queries/toml/injections.scm
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/queries/toml/injections.scm
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/queries/unifieddiff/highlights.scm
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/queries/unifieddiff/highlights.scm
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/queries/uri/highlights.scm
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/queries/uri/highlights.scm
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/tests/minimal_init.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/tests/minimal_init.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/tests/test_cmdline_completion_providers.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/tests/test_cmdline_completion_providers.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/tests/test_cmdline_completion_rpc.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/tests/test_cmdline_completion_rpc.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/tests/test_laser.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/tests/test_laser.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/tests/test_skkelua_laser.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/tests/test_skkelua_laser.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/init.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/init.lua
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/dot_config/nvim/lazy-lock.json
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: dot_config/nvim/lazy-lock.json
-    - url: >-
-        https://github.com/atusy/dotfiles/blob/a45d244cbaca9e4415c4cf3c0ad79083f5376ebd/.nvim.lua
-      hash: a45d244cbaca9e4415c4cf3c0ad79083f5376ebd
-      name: .nvim.lua
-  part: 後編
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim/after/lsp/deno.lua
+      hash: null
+      name: nvim/after/lsp/deno.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim/after/lsp/lemminx.lua
+      hash: null
+      name: nvim/after/lsp/lemminx.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim/after/lsp/lua_ls.lua
+      hash: null
+      name: nvim/after/lsp/lua_ls.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim/after/lsp/powershell_es.lua
+      hash: null
+      name: nvim/after/lsp/powershell_es.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim/snippets/dosbatch.json
+      hash: null
+      name: nvim/snippets/dosbatch.json
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim/snippets/javascript.json
+      hash: null
+      name: nvim/snippets/javascript.json
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim/snippets/lua.json
+      hash: null
+      name: nvim/snippets/lua.json
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim/snippets/package.json
+      hash: null
+      name: nvim/snippets/package.json
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim/snippets/ps1.json
+      hash: null
+      name: nvim/snippets/ps1.json
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim/snippets/python.json
+      hash: null
+      name: nvim/snippets/python.json
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim/snippets/rust.json
+      hash: null
+      name: nvim/snippets/rust.json
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim/snippets/toml.json
+      hash: null
+      name: nvim/snippets/toml.json
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim/snippets/typescript.json
+      hash: null
+      name: nvim/snippets/typescript.json
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim/snippets/vim.json
+      hash: null
+      name: nvim/snippets/vim.json
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim/snippets/yaml.json
+      hash: null
+      name: nvim/snippets/yaml.json
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim/snippets/zsh.json
+      hash: null
+      name: nvim/snippets/zsh.json
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim/.luarc.json
+      hash: null
+      name: nvim/.luarc.json
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim/.yuilink
+      hash: null
+      name: nvim/.yuilink
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim/init.lua
+      hash: null
+      name: nvim/init.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/after/lsp/deno.lua
+      hash: null
+      name: nvim_dvpm/after/lsp/deno.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/after/lsp/lemminx.lua
+      hash: null
+      name: nvim_dvpm/after/lsp/lemminx.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/after/lsp/lua_ls.lua
+      hash: null
+      name: nvim_dvpm/after/lsp/lua_ls.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/after/lsp/powershell_es.lua
+      hash: null
+      name: nvim_dvpm/after/lsp/powershell_es.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/@ddc-filters/converter_cmdline.ts
+      hash: null
+      name: nvim_dvpm/denops/@ddc-filters/converter_cmdline.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/ai.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/ai.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/blink.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/blink.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/bluesky.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/bluesky.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/care.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/care.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/chezmoi.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/chezmoi.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/clap.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/clap.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/cmp.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/cmp.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/coc.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/coc.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/colors.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/colors.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/compl.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/compl.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/ddc.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/ddc.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/ddu.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/ddu.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/deck.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/deck.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/denops.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/denops.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/edit.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/edit.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/fall.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/fall.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/fern.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/fern.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/filetypes.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/filetypes.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/fun.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/fun.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/git.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/git.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/ix.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/ix.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/libs.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/libs.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/lsp.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/lsp.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/memo.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/memo.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/mini.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/mini.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/motion.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/motion.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/neotree.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/neotree.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/nvimtree.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/nvimtree.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/oil.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/oil.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/operator.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/operator.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/quickfix.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/quickfix.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/runner.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/runner.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/search.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/search.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/snacks.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/snacks.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/snippet.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/snippet.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/startup.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/startup.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/statusline.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/statusline.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/telescope.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/telescope.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/terminal.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/terminal.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/test.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/test.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/textobj.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/textobj.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/tmux.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/tmux.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/todo.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/todo.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/treesitter.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/treesitter.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/twitter.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/twitter.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/ui.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/ui.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/util.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/util.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/window.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/window.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/yazi.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/yazi.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins/zellij.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins/zellij.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/cache.ts
+      hash: null
+      name: nvim_dvpm/denops/config/cache.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/command.ts
+      hash: null
+      name: nvim_dvpm/denops/config/command.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/deno.json
+      hash: null
+      name: nvim_dvpm/denops/config/deno.json
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/filetype.ts
+      hash: null
+      name: nvim_dvpm/denops/config/filetype.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/fvim.ts
+      hash: null
+      name: nvim_dvpm/denops/config/fvim.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/keymap.ts
+      hash: null
+      name: nvim_dvpm/denops/config/keymap.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/main.ts
+      hash: null
+      name: nvim_dvpm/denops/config/main.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/neovide.ts
+      hash: null
+      name: nvim_dvpm/denops/config/neovide.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/neovimqt.ts
+      hash: null
+      name: nvim_dvpm/denops/config/neovimqt.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/nvy.ts
+      hash: null
+      name: nvim_dvpm/denops/config/nvy.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/option.ts
+      hash: null
+      name: nvim_dvpm/denops/config/option.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/plugins.ts
+      hash: null
+      name: nvim_dvpm/denops/config/plugins.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/pluginstatus.ts
+      hash: null
+      name: nvim_dvpm/denops/config/pluginstatus.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/showinfo.ts
+      hash: null
+      name: nvim_dvpm/denops/config/showinfo.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/util.ts
+      hash: null
+      name: nvim_dvpm/denops/config/util.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/weather.ts
+      hash: null
+      name: nvim_dvpm/denops/config/weather.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/denops/config/wsl.ts
+      hash: null
+      name: nvim_dvpm/denops/config/wsl.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/fall/custom.ts
+      hash: null
+      name: nvim_dvpm/fall/custom.ts
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/plugin/.gitignore
+      hash: null
+      name: nvim_dvpm/plugin/.gitignore
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/aerial.lua
+      hash: null
+      name: nvim_dvpm/rc/after/aerial.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/alpha-nvim.lua
+      hash: null
+      name: nvim_dvpm/rc/after/alpha-nvim.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/autolist.lua
+      hash: null
+      name: nvim_dvpm/rc/after/autolist.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/avante.lua
+      hash: null
+      name: nvim_dvpm/rc/after/avante.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/baleia.vim
+      hash: null
+      name: nvim_dvpm/rc/after/baleia.vim
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/barbar.lua
+      hash: null
+      name: nvim_dvpm/rc/after/barbar.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/before.lua
+      hash: null
+      name: nvim_dvpm/rc/after/before.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/bigfile.lua
+      hash: null
+      name: nvim_dvpm/rc/after/bigfile.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/billboard.lua
+      hash: null
+      name: nvim_dvpm/rc/after/billboard.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/blink.cmp.lua
+      hash: null
+      name: nvim_dvpm/rc/after/blink.cmp.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/blink.indent.lua
+      hash: null
+      name: nvim_dvpm/rc/after/blink.indent.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/blink.pairs.lua
+      hash: null
+      name: nvim_dvpm/rc/after/blink.pairs.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/bookmarks.lua
+      hash: null
+      name: nvim_dvpm/rc/after/bookmarks.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/care.lua
+      hash: null
+      name: nvim_dvpm/rc/after/care.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/chezmoi.lua
+      hash: null
+      name: nvim_dvpm/rc/after/chezmoi.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/chronicle.vim
+      hash: null
+      name: nvim_dvpm/rc/after/chronicle.vim
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/cinnamon.lua
+      hash: null
+      name: nvim_dvpm/rc/after/cinnamon.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/clever-f.vim
+      hash: null
+      name: nvim_dvpm/rc/after/clever-f.vim
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/codecompanion.lua
+      hash: null
+      name: nvim_dvpm/rc/after/codecompanion.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/codesnap.lua
+      hash: null
+      name: nvim_dvpm/rc/after/codesnap.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/command-and-cursor.lua
+      hash: null
+      name: nvim_dvpm/rc/after/command-and-cursor.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/compl.lua
+      hash: null
+      name: nvim_dvpm/rc/after/compl.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/conform.lua
+      hash: null
+      name: nvim_dvpm/rc/after/conform.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/ddu.vim
+      hash: null
+      name: nvim_dvpm/rc/after/ddu.vim
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/deck-source-chronicle.lua
+      hash: null
+      name: nvim_dvpm/rc/after/deck-source-chronicle.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/dial.lua
+      hash: null
+      name: nvim_dvpm/rc/after/dial.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/diffview.lua
+      hash: null
+      name: nvim_dvpm/rc/after/diffview.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/dmacro.lua
+      hash: null
+      name: nvim_dvpm/rc/after/dmacro.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/drop.lua
+      hash: null
+      name: nvim_dvpm/rc/after/drop.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/dropbar.lua
+      hash: null
+      name: nvim_dvpm/rc/after/dropbar.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/edgy.lua
+      hash: null
+      name: nvim_dvpm/rc/after/edgy.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/editable-term.lua
+      hash: null
+      name: nvim_dvpm/rc/after/editable-term.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/eyeliner.lua
+      hash: null
+      name: nvim_dvpm/rc/after/eyeliner.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/fidget.lua
+      hash: null
+      name: nvim_dvpm/rc/after/fidget.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/flash.lua
+      hash: null
+      name: nvim_dvpm/rc/after/flash.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/github-actions.lua
+      hash: null
+      name: nvim_dvpm/rc/after/github-actions.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/grug-far.lua
+      hash: null
+      name: nvim_dvpm/rc/after/grug-far.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/gx.lua
+      hash: null
+      name: nvim_dvpm/rc/after/gx.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/haritsuke.lua
+      hash: null
+      name: nvim_dvpm/rc/after/haritsuke.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/here.lua
+      hash: null
+      name: nvim_dvpm/rc/after/here.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/in-and-out.lua
+      hash: null
+      name: nvim_dvpm/rc/after/in-and-out.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/incline.lua
+      hash: null
+      name: nvim_dvpm/rc/after/incline.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/indent-blankline.lua
+      hash: null
+      name: nvim_dvpm/rc/after/indent-blankline.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/jab.lua
+      hash: null
+      name: nvim_dvpm/rc/after/jab.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/jsontoml.vim
+      hash: null
+      name: nvim_dvpm/rc/after/jsontoml.vim
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/jsonyaml.vim
+      hash: null
+      name: nvim_dvpm/rc/after/jsonyaml.vim
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/junkfile.vim
+      hash: null
+      name: nvim_dvpm/rc/after/junkfile.vim
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/lazygit.lua
+      hash: null
+      name: nvim_dvpm/rc/after/lazygit.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/line-number-change-mode.lua
+      hash: null
+      name: nvim_dvpm/rc/after/line-number-change-mode.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/lualine.lua
+      hash: null
+      name: nvim_dvpm/rc/after/lualine.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/luminate.lua
+      hash: null
+      name: nvim_dvpm/rc/after/luminate.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/markdown-toggle.lua
+      hash: null
+      name: nvim_dvpm/rc/after/markdown-toggle.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/markdown.lua
+      hash: null
+      name: nvim_dvpm/rc/after/markdown.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/mason-lspconfig.lua
+      hash: null
+      name: nvim_dvpm/rc/after/mason-lspconfig.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/megatoggler.lua
+      hash: null
+      name: nvim_dvpm/rc/after/megatoggler.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/mini.lua
+      hash: null
+      name: nvim_dvpm/rc/after/mini.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/modes.lua
+      hash: null
+      name: nvim_dvpm/rc/after/modes.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/modesearch.lua
+      hash: null
+      name: nvim_dvpm/rc/after/modesearch.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/neo-tree.lua
+      hash: null
+      name: nvim_dvpm/rc/after/neo-tree.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/neocodeium.lua
+      hash: null
+      name: nvim_dvpm/rc/after/neocodeium.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/neoscroll.lua
+      hash: null
+      name: nvim_dvpm/rc/after/neoscroll.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/neotest.lua
+      hash: null
+      name: nvim_dvpm/rc/after/neotest.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/none-ls.lua
+      hash: null
+      name: nvim_dvpm/rc/after/none-ls.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/noti.lua
+      hash: null
+      name: nvim_dvpm/rc/after/noti.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/notifier.lua
+      hash: null
+      name: nvim_dvpm/rc/after/notifier.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/nvim-aider.lua
+      hash: null
+      name: nvim_dvpm/rc/after/nvim-aider.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/nvim-cmp.lua
+      hash: null
+      name: nvim_dvpm/rc/after/nvim-cmp.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/nvim-dansa.lua
+      hash: null
+      name: nvim_dvpm/rc/after/nvim-dansa.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/nvim-deck.lua
+      hash: null
+      name: nvim_dvpm/rc/after/nvim-deck.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/nvim-hlslens.lua
+      hash: null
+      name: nvim_dvpm/rc/after/nvim-hlslens.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/nvim-ix.lua
+      hash: null
+      name: nvim_dvpm/rc/after/nvim-ix.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/nvim-lint.lua
+      hash: null
+      name: nvim_dvpm/rc/after/nvim-lint.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/nvim-lsp-endhints.lua
+      hash: null
+      name: nvim_dvpm/rc/after/nvim-lsp-endhints.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/nvim-lspconfig.lua
+      hash: null
+      name: nvim_dvpm/rc/after/nvim-lspconfig.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/nvim-notify.lua
+      hash: null
+      name: nvim_dvpm/rc/after/nvim-notify.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/nvim-nu.lua
+      hash: null
+      name: nvim_dvpm/rc/after/nvim-nu.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/nvim-scissors.lua
+      hash: null
+      name: nvim_dvpm/rc/after/nvim-scissors.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/nvim-silicon.lua
+      hash: null
+      name: nvim_dvpm/rc/after/nvim-silicon.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/nvim-spectre.lua
+      hash: null
+      name: nvim_dvpm/rc/after/nvim-spectre.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/nvim-swim.lua
+      hash: null
+      name: nvim_dvpm/rc/after/nvim-swim.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/nvim-tree.lua
+      hash: null
+      name: nvim_dvpm/rc/after/nvim-tree.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/nvim-treesitter-context.lua
+      hash: null
+      name: nvim_dvpm/rc/after/nvim-treesitter-context.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/nvim-treesitter.lua
+      hash: null
+      name: nvim_dvpm/rc/after/nvim-treesitter.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/nvim-ts-autotag.lua
+      hash: null
+      name: nvim_dvpm/rc/after/nvim-ts-autotag.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/nvim-ufo.lua
+      hash: null
+      name: nvim_dvpm/rc/after/nvim-ufo.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/nvim-yati.lua
+      hash: null
+      name: nvim_dvpm/rc/after/nvim-yati.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/obsidian.lua
+      hash: null
+      name: nvim_dvpm/rc/after/obsidian.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/octo.lua
+      hash: null
+      name: nvim_dvpm/rc/after/octo.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/octohub.lua
+      hash: null
+      name: nvim_dvpm/rc/after/octohub.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/oil.lua
+      hash: null
+      name: nvim_dvpm/rc/after/oil.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/ollama.lua
+      hash: null
+      name: nvim_dvpm/rc/after/ollama.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/other.lua
+      hash: null
+      name: nvim_dvpm/rc/after/other.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/persistence.lua
+      hash: null
+      name: nvim_dvpm/rc/after/persistence.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/pomodoro.lua
+      hash: null
+      name: nvim_dvpm/rc/after/pomodoro.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/qfpreview.lua
+      hash: null
+      name: nvim_dvpm/rc/after/qfpreview.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/quicker.lua
+      hash: null
+      name: nvim_dvpm/rc/after/quicker.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/refactoring.lua
+      hash: null
+      name: nvim_dvpm/rc/after/refactoring.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/render-markdown.lua
+      hash: null
+      name: nvim_dvpm/rc/after/render-markdown.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/rust-tools.lua
+      hash: null
+      name: nvim_dvpm/rc/after/rust-tools.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/rustaceanvim.lua
+      hash: null
+      name: nvim_dvpm/rc/after/rustaceanvim.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/sg.lua
+      hash: null
+      name: nvim_dvpm/rc/after/sg.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/sidekick.lua
+      hash: null
+      name: nvim_dvpm/rc/after/sidekick.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/size-matters.lua
+      hash: null
+      name: nvim_dvpm/rc/after/size-matters.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/slimline.lua
+      hash: null
+      name: nvim_dvpm/rc/after/slimline.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/smart-motion.lua
+      hash: null
+      name: nvim_dvpm/rc/after/smart-motion.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/snacks.lua
+      hash: null
+      name: nvim_dvpm/rc/after/snacks.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/ssr.lua
+      hash: null
+      name: nvim_dvpm/rc/after/ssr.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/staba.lua
+      hash: null
+      name: nvim_dvpm/rc/after/staba.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/tailwind-fold.lua
+      hash: null
+      name: nvim_dvpm/rc/after/tailwind-fold.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/tailwind-tools.lua
+      hash: null
+      name: nvim_dvpm/rc/after/tailwind-tools.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/telescope-chronicle.lua
+      hash: null
+      name: nvim_dvpm/rc/after/telescope-chronicle.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/telescope-egrepify.lua
+      hash: null
+      name: nvim_dvpm/rc/after/telescope-egrepify.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/telescope-file-browser.lua
+      hash: null
+      name: nvim_dvpm/rc/after/telescope-file-browser.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/telescope-frecency.lua
+      hash: null
+      name: nvim_dvpm/rc/after/telescope-frecency.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/telescope-project.lua
+      hash: null
+      name: nvim_dvpm/rc/after/telescope-project.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/telescope.lua
+      hash: null
+      name: nvim_dvpm/rc/after/telescope.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/tiny-term.lua
+      hash: null
+      name: nvim_dvpm/rc/after/tiny-term.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/toggleterm.lua
+      hash: null
+      name: nvim_dvpm/rc/after/toggleterm.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/treemonkey.lua
+      hash: null
+      name: nvim_dvpm/rc/after/treemonkey.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/treesitter-compat-highlights.lua
+      hash: null
+      name: nvim_dvpm/rc/after/treesitter-compat-highlights.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/treesj.lua
+      hash: null
+      name: nvim_dvpm/rc/after/treesj.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/veil.lua
+      hash: null
+      name: nvim_dvpm/rc/after/veil.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/vim-ambicmd.vim
+      hash: null
+      name: nvim_dvpm/rc/after/vim-ambicmd.vim
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/vim-clap.vim
+      hash: null
+      name: nvim_dvpm/rc/after/vim-clap.vim
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/vim-edgemotion.lua
+      hash: null
+      name: nvim_dvpm/rc/after/vim-edgemotion.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/vim-gin.lua
+      hash: null
+      name: nvim_dvpm/rc/after/vim-gin.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/vim-incopen.vim
+      hash: null
+      name: nvim_dvpm/rc/after/vim-incopen.vim
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/vim-matchup.lua
+      hash: null
+      name: nvim_dvpm/rc/after/vim-matchup.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/vim-quickhl.vim
+      hash: null
+      name: nvim_dvpm/rc/after/vim-quickhl.vim
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/vim-vsnip.vim
+      hash: null
+      name: nvim_dvpm/rc/after/vim-vsnip.vim
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/which-key.lua
+      hash: null
+      name: nvim_dvpm/rc/after/which-key.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/wilder.lua
+      hash: null
+      name: nvim_dvpm/rc/after/wilder.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/windsurf.lua
+      hash: null
+      name: nvim_dvpm/rc/after/windsurf.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/after/yazi.lua
+      hash: null
+      name: nvim_dvpm/rc/after/yazi.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/before/asyncsearcher.lua
+      hash: null
+      name: nvim_dvpm/rc/before/asyncsearcher.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/before/asyncwalker.lua
+      hash: null
+      name: nvim_dvpm/rc/before/asyncwalker.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/before/augment.lua
+      hash: null
+      name: nvim_dvpm/rc/before/augment.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/before/bimove.vim
+      hash: null
+      name: nvim_dvpm/rc/before/bimove.vim
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/before/chronicle.vim
+      hash: null
+      name: nvim_dvpm/rc/before/chronicle.vim
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/before/committia.vim
+      hash: null
+      name: nvim_dvpm/rc/before/committia.vim
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/before/denops-shared-server.vim
+      hash: null
+      name: nvim_dvpm/rc/before/denops-shared-server.vim
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/before/denops.lua
+      hash: null
+      name: nvim_dvpm/rc/before/denops.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/before/denops.vim
+      hash: null
+      name: nvim_dvpm/rc/before/denops.vim
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/before/fall.lua
+      hash: null
+      name: nvim_dvpm/rc/before/fall.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/before/hellshake-yano.lua
+      hash: null
+      name: nvim_dvpm/rc/before/hellshake-yano.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/before/hitori.lua
+      hash: null
+      name: nvim_dvpm/rc/before/hitori.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/before/memolist.vim
+      hash: null
+      name: nvim_dvpm/rc/before/memolist.vim
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/before/vim-ambicmd.vim
+      hash: null
+      name: nvim_dvpm/rc/before/vim-ambicmd.vim
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/before/vim-fall-modal.vim
+      hash: null
+      name: nvim_dvpm/rc/before/vim-fall-modal.vim
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/before/vim-gin.lua
+      hash: null
+      name: nvim_dvpm/rc/before/vim-gin.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/rc/before/vim-incopen.vim
+      hash: null
+      name: nvim_dvpm/rc/before/vim-incopen.vim
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/snippets/dosbatch.json
+      hash: null
+      name: nvim_dvpm/snippets/dosbatch.json
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/snippets/dosbatch.toml
+      hash: null
+      name: nvim_dvpm/snippets/dosbatch.toml
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/snippets/javascript.json
+      hash: null
+      name: nvim_dvpm/snippets/javascript.json
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/snippets/lua.json
+      hash: null
+      name: nvim_dvpm/snippets/lua.json
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/snippets/lua.toml
+      hash: null
+      name: nvim_dvpm/snippets/lua.toml
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/snippets/ps1.json
+      hash: null
+      name: nvim_dvpm/snippets/ps1.json
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/snippets/ps1.toml
+      hash: null
+      name: nvim_dvpm/snippets/ps1.toml
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/snippets/python.toml
+      hash: null
+      name: nvim_dvpm/snippets/python.toml
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/snippets/rust.json
+      hash: null
+      name: nvim_dvpm/snippets/rust.json
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/snippets/rust.toml
+      hash: null
+      name: nvim_dvpm/snippets/rust.toml
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/snippets/toml.json
+      hash: null
+      name: nvim_dvpm/snippets/toml.json
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/snippets/toml.toml
+      hash: null
+      name: nvim_dvpm/snippets/toml.toml
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/snippets/typescript.json
+      hash: null
+      name: nvim_dvpm/snippets/typescript.json
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/snippets/typescript.toml
+      hash: null
+      name: nvim_dvpm/snippets/typescript.toml
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/snippets/vim.toml
+      hash: null
+      name: nvim_dvpm/snippets/vim.toml
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/snippets/yaml.toml
+      hash: null
+      name: nvim_dvpm/snippets/yaml.toml
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/snippets/zsh.toml
+      hash: null
+      name: nvim_dvpm/snippets/zsh.toml
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/.gitignore
+      hash: null
+      name: nvim_dvpm/.gitignore
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/.luarc.json
+      hash: null
+      name: nvim_dvpm/.luarc.json
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/coc-settings.json
+      hash: null
+      name: nvim_dvpm/coc-settings.json
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/deno.json
+      hash: null
+      name: nvim_dvpm/deno.json
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim_dvpm/init.lua
+      hash: null
+      name: nvim_dvpm/init.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim-editor/.yuilink
+      hash: null
+      name: nvim-editor/.yuilink
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim-editor/init.lua
+      hash: null
+      name: nvim-editor/init.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/nvim-rocks/init.lua
+      hash: null
+      name: nvim-rocks/init.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/0xstepit/flow.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/0xstepit/flow.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/4513ECHO/vim-snipewin/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/4513ECHO/vim-snipewin/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/54L1M/Oshen.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/54L1M/Oshen.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/Aasim-A/scrollEOF.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/Aasim-A/scrollEOF.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/Abizrh/beastie.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/Abizrh/beastie.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/akinsho/git-conflict.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/akinsho/git-conflict.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/akinsho/toggleterm.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/akinsho/toggleterm.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/atusy/treemonkey.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/atusy/treemonkey.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/Bakudankun/BackAndForward.vim/before.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/Bakudankun/BackAndForward.vim/before.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/Bakudankun/BackAndForward.vim/init.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/Bakudankun/BackAndForward.vim/init.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/basyura/dsky.vim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/basyura/dsky.vim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/Bekaboo/dropbar.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/Bekaboo/dropbar.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/chrisgrieser/nvim-chainsaw/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/chrisgrieser/nvim-chainsaw/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/chrisgrieser/nvim-early-retirement/after.lua
+      hash: null
+      name: >-
+        rvpm/nvim/plugins/github.com/chrisgrieser/nvim-early-retirement/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/chrisgrieser/nvim-lsp-endhints/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/chrisgrieser/nvim-lsp-endhints/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/chrisgrieser/nvim-origami/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/chrisgrieser/nvim-origami/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/chrisgrieser/nvim-origami/init.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/chrisgrieser/nvim-origami/init.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/chrisgrieser/nvim-scissors/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/chrisgrieser/nvim-scissors/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/chrishrb/gx.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/chrishrb/gx.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/clabby/difftastic.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/clabby/difftastic.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/crispybaccoon/evergarden/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/crispybaccoon/evergarden/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/DanilaMihailov/beacon.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/DanilaMihailov/beacon.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/delphinus/md-render.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/delphinus/md-render.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/diegoulloao/neofusion.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/diegoulloao/neofusion.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/DrKJeff16/project.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/DrKJeff16/project.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/epwalsh/obsidian.nvim/before.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/epwalsh/obsidian.nvim/before.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/fei6409/log-highlight.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/fei6409/log-highlight.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/folke/drop.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/folke/drop.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/folke/edgy.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/folke/edgy.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/folke/lazydev.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/folke/lazydev.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/folke/persistence.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/folke/persistence.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/folke/sidekick.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/folke/sidekick.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/folke/snacks.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/folke/snacks.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/folke/todo-comments.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/folke/todo-comments.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/folke/trouble.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/folke/trouble.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/folke/which-key.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/folke/which-key.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/frostzt/bongo-cat.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/frostzt/bongo-cat.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/gen740/SmoothCursor.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/gen740/SmoothCursor.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/glidenote/memolist.vim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/glidenote/memolist.vim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/glidenote/memolist.vim/before.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/glidenote/memolist.vim/before.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/glyccogen/imprint.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/glyccogen/imprint.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/haya14busa/vim-edgemotion/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/haya14busa/vim-edgemotion/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/hrsh7th/nvim-dansa/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/hrsh7th/nvim-dansa/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/hrsh7th/nvim-insx/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/hrsh7th/nvim-insx/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/hrsh7th/nvim-linkedit/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/hrsh7th/nvim-linkedit/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/itchyny/calendar.vim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/itchyny/calendar.vim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/itchyny/calendar.vim/init.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/itchyny/calendar.vim/init.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/j-hui/fidget.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/j-hui/fidget.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/JohnnyJumper/theme-peeper.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/JohnnyJumper/theme-peeper.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/juliuswaldmann/here.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/juliuswaldmann/here.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/kako-jun/chunkundo.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/kako-jun/chunkundo.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/kana/vim-operator-replace/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/kana/vim-operator-replace/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/kevinhwang91/nvim-bqf/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/kevinhwang91/nvim-bqf/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/kevinhwang91/nvim-fundo/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/kevinhwang91/nvim-fundo/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/kevinhwang91/nvim-hlslens/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/kevinhwang91/nvim-hlslens/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/L3MON4D3/LuaSnip/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/L3MON4D3/LuaSnip/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/lambdalisue/nvim-aibo/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/lambdalisue/nvim-aibo/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/lambdalisue/vim-gin/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/lambdalisue/vim-gin/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/lambdalisue/vim-gin/before.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/lambdalisue/vim-gin/before.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/lambdalisue/vim-suda/before.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/lambdalisue/vim-suda/before.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/lambdalisue/vim-suda/init.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/lambdalisue/vim-suda/init.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/lewis6991/gitsigns.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/lewis6991/gitsigns.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/lewis6991/hover.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/lewis6991/hover.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/lewis6991/hover.nvim/before.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/lewis6991/hover.nvim/before.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/lewis6991/satellite.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/lewis6991/satellite.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/LumaKernel/nvim-visual-eof.lua/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/LumaKernel/nvim-visual-eof.lua/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/luukvbaal/statuscol.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/luukvbaal/statuscol.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/m-demare/hlargs.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/m-demare/hlargs.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/MagicDuck/grug-far.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/MagicDuck/grug-far.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/manuuurino/autoread.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/manuuurino/autoread.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/mason-org/mason-lspconfig.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/mason-org/mason-lspconfig.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/mason-org/mason.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/mason-org/mason.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/mattn/vim-sonictemplate/init.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/mattn/vim-sonictemplate/init.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/mawkler/hml.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/mawkler/hml.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/mei28/qfc.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/mei28/qfc.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/mfussenegger/nvim-lint/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/mfussenegger/nvim-lint/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/mihaifm/MegaToggler/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/mihaifm/MegaToggler/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/mikavilpas/yazi.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/mikavilpas/yazi.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/monaqa/dial.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/monaqa/dial.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/mopp/smartnumber.vim/init.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/mopp/smartnumber.vim/init.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/mrcjkb/rustaceanvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/mrcjkb/rustaceanvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/mrjones2014/smart-splits.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/mrjones2014/smart-splits.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/NeogitOrg/neogit/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/NeogitOrg/neogit/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/neovim/nvim-lspconfig/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/neovim/nvim-lspconfig/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/NicholasZolton/neojj/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/NicholasZolton/neojj/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/NicholasZolton/neojj/before.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/NicholasZolton/neojj/before.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/ntpeters/vim-better-whitespace/init.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/ntpeters/vim-better-whitespace/init.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/nvim-lualine/lualine.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/nvim-lualine/lualine.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/nvim-tree/nvim-web-devicons/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/nvim-tree/nvim-web-devicons/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/nvim-treesitter/nvim-treesitter/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/nvim-treesitter/nvim-treesitter/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/nvim-treesitter/nvim-treesitter-context/after.lua
+      hash: null
+      name: >-
+        rvpm/nvim/plugins/github.com/nvim-treesitter/nvim-treesitter-context/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/nvim-zh/colorful-winsep.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/nvim-zh/colorful-winsep.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/nvimdev/lspsaga.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/nvimdev/lspsaga.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/nvimdev/lspsaga.nvim/before.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/nvimdev/lspsaga.nvim/before.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/onsails/lspkind.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/onsails/lspkind.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/previm/previm/init.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/previm/previm/init.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/pwntester/octo.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/pwntester/octo.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/rachartier/tiny-inline-diagnostic.nvim/after.lua
+      hash: null
+      name: >-
+        rvpm/nvim/plugins/github.com/rachartier/tiny-inline-diagnostic.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/rhysd/committia.vim/before.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/rhysd/committia.vim/before.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/rmagatti/auto-session/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/rmagatti/auto-session/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/rmehri01/onenord.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/rmehri01/onenord.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/roodolv/markdown-toggle.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/roodolv/markdown-toggle.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/saghen/blink.cmp/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/saghen/blink.cmp/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/scottmckendry/cyberdream.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/scottmckendry/cyberdream.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/simeji/winresizer/init.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/simeji/winresizer/init.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/sindrets/diffview.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/sindrets/diffview.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/skanehira/github-actions.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/skanehira/github-actions.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/smit4k/snapshot.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/smit4k/snapshot.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/sschleemilch/slimline.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/sschleemilch/slimline.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/stevearc/aerial.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/stevearc/aerial.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/stevearc/conform.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/stevearc/conform.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/stevearc/overseer.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/stevearc/overseer.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/takeshid/whyis.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/takeshid/whyis.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/tani/dmacro.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/tani/dmacro.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/tenxsoydev/size-matters.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/tenxsoydev/size-matters.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/terryma/vim-expand-region/before.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/terryma/vim-expand-region/before.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/terryma/vim-expand-region/init.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/terryma/vim-expand-region/init.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/ThePrimeagen/refactoring.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/ThePrimeagen/refactoring.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/thinca/vim-ambicmd/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/thinca/vim-ambicmd/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/thinca/vim-ambicmd/before.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/thinca/vim-ambicmd/before.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/thinca/vim-partedit/init.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/thinca/vim-partedit/init.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/tyru/open-browser.vim/before.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/tyru/open-browser.vim/before.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/uga-rosa/ccc.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/uga-rosa/ccc.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/uga-rosa/contextment.vim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/uga-rosa/contextment.vim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/unblevable/quick-scope/init.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/unblevable/quick-scope/init.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/vim-denops/denops.vim/before.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/vim-denops/denops.vim/before.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/vim-test/vim-test/init.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/vim-test/vim-test/init.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/VonHeikemen/ts-enable.nvim/init.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/VonHeikemen/ts-enable.nvim/init.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/xvzc/chezmoi.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/xvzc/chezmoi.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/y3owk1n/undo-glow.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/y3owk1n/undo-glow.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/ysmb-wtsg/in-and-out.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/ysmb-wtsg/in-and-out.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/yuki-yano/zero.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/yuki-yano/zero.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/yukimemi/ahdr.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/yukimemi/ahdr.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/yukimemi/ahdr.vim/init.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/yukimemi/ahdr.vim/init.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/yukimemi/asyncsearcher.vim/before.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/yukimemi/asyncsearcher.vim/before.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/yukimemi/asyncwalker.vim/before.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/yukimemi/asyncwalker.vim/before.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/yukimemi/autocursor.vim/init.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/yukimemi/autocursor.vim/init.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/yukimemi/autoreplacer.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/yukimemi/autoreplacer.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/yukimemi/autoreplacer.vim/init.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/yukimemi/autoreplacer.vim/init.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/yukimemi/chronicle.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/yukimemi/chronicle.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/yukimemi/chronicle.vim/before.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/yukimemi/chronicle.vim/before.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/yukimemi/engawa.nvim/before.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/yukimemi/engawa.nvim/before.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/yukimemi/futago.vim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/yukimemi/futago.vim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/yukimemi/futago.vim/init.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/yukimemi/futago.vim/init.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/yukimemi/hitori.vim/before.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/yukimemi/hitori.vim/before.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/yukimemi/irodori.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/yukimemi/irodori.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/yukimemi/kiri-source-chronicle.nvim/after.lua
+      hash: null
+      name: >-
+        rvpm/nvim/plugins/github.com/yukimemi/kiri-source-chronicle.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/yukimemi/kiri.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/yukimemi/kiri.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/yukimemi/lumiris.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/yukimemi/lumiris.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/yukimemi/lumiris.nvim/before.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/yukimemi/lumiris.nvim/before.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/yukimemi/lumiris.vim/before.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/yukimemi/lumiris.vim/before.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/yukimemi/noren.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/yukimemi/noren.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/yukimemi/omp-term.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/yukimemi/omp-term.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/yukimemi/rvpm.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/yukimemi/rvpm.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/yukimemi/silentsaver.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/yukimemi/silentsaver.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/yukimemi/silentsaver.nvim/before.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/yukimemi/silentsaver.nvim/before.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/yukimemi/silentsaver.vim/init.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/yukimemi/silentsaver.vim/init.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/yukimemi/snacks-source-chronicle/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/yukimemi/snacks-source-chronicle/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/yukimemi/snacks-source-chronicle/before.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/yukimemi/snacks-source-chronicle/before.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/plugins/github.com/Zeioth/hot-reload.nvim/after.lua
+      hash: null
+      name: rvpm/nvim/plugins/github.com/Zeioth/hot-reload.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/.luarc.json
+      hash: null
+      name: rvpm/nvim/.luarc.json
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/after.lua
+      hash: null
+      name: rvpm/nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/before.lua
+      hash: null
+      name: rvpm/nvim/before.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim/config.toml
+      hash: null
+      name: rvpm/nvim/config.toml
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim-editor/plugins/github.com/roodolv/markdown-toggle.nvim/after.lua
+      hash: null
+      name: >-
+        rvpm/nvim-editor/plugins/github.com/roodolv/markdown-toggle.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim-editor/plugins/github.com/yukimemi/rvpm.nvim/after.lua
+      hash: null
+      name: rvpm/nvim-editor/plugins/github.com/yukimemi/rvpm.nvim/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim-editor/after.lua
+      hash: null
+      name: rvpm/nvim-editor/after.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim-editor/before.lua
+      hash: null
+      name: rvpm/nvim-editor/before.lua
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm/nvim-editor/config.toml
+      hash: null
+      name: rvpm/nvim-editor/config.toml
+    - url: >-
+        https://github.com/yukimemi/dotfiles/blob/main/home/.config/rvpm_test/init.lua
+      hash: null
+      name: rvpm_test/init.lua
+  part: null
   other: null
